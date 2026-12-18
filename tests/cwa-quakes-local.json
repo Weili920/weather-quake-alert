@@ -1,0 +1,485 @@
+{
+ "success": "true",
+ "result": {
+  "resource_id": "E-A0016-001",
+  "fields": [
+   {
+    "id": "datasetDescription",
+    "type": "String"
+   },
+   {
+    "id": "IssueTime",
+    "type": "Timestamp"
+   },
+   {
+    "id": "EndTime",
+    "type": "Timestamp"
+   },
+   {
+    "id": "EarthquakeNo",
+    "type": "Integer"
+   },
+   {
+    "id": "ReportType",
+    "type": "String"
+   },
+   {
+    "id": "ReportColor",
+    "type": "String"
+   },
+   {
+    "id": "ReportContent",
+    "type": "String"
+   },
+   {
+    "id": "ReportImageURI",
+    "type": "String"
+   },
+   {
+    "id": "ReportRemark",
+    "type": "String"
+   },
+   {
+    "id": "Web",
+    "type": "String"
+   },
+   {
+    "id": "OriginTime",
+    "type": "Timestamp"
+   },
+   {
+    "id": "Source",
+    "type": "String"
+   },
+   {
+    "id": "FocalDepth",
+    "type": "Float"
+   },
+   {
+    "id": "Location",
+    "type": "String"
+   },
+   {
+    "id": "EpicenterLatitude",
+    "type": "Float"
+   },
+   {
+    "id": "EpicenterLongitude",
+    "type": "Float"
+   },
+   {
+    "id": "MagnitudeType",
+    "type": "String"
+   },
+   {
+    "id": "MagnitudeValue",
+    "type": "Float"
+   },
+   {
+    "id": "AreaDesc",
+    "type": "String"
+   },
+   {
+    "id": "CountyName",
+    "type": "String"
+   },
+   {
+    "id": "InfoStatus",
+    "type": "String"
+   },
+   {
+    "id": "AreaIntensity",
+    "type": "String"
+   },
+   {
+    "id": "unit",
+    "type": "String"
+   },
+   {
+    "id": "EWComponent",
+    "type": "String"
+   },
+   {
+    "id": "NSComponent",
+    "type": "String"
+   },
+   {
+    "id": "VComponent",
+    "type": "String"
+   },
+   {
+    "id": "IntScaleValue",
+    "type": "String"
+   },
+   {
+    "id": "StationName",
+    "type": "String"
+   },
+   {
+    "id": "StationID",
+    "type": "String"
+   },
+   {
+    "id": "IntScaleValue",
+    "type": "Float"
+   },
+   {
+    "id": "IntScaleValue",
+    "type": "Float"
+   },
+   {
+    "id": "IntScaleValue",
+    "type": "String"
+   },
+   {
+    "id": "StationLatitude",
+    "type": "Float"
+   },
+   {
+    "id": "StationLongitude",
+    "type": "Float"
+   }
+  ]
+ },
+ "records": {
+  "datasetDescription": "地震報告",
+  "Earthquake": [
+   {
+    "IssueTime": "2026-12-17T17:12:13+08:00",
+    "ValidTime": {
+     "EndTime": "2026-12-18T01:12:13+08:00"
+    },
+    "EarthquakeNo": 115000,
+    "ReportType": "地震報告",
+    "ReportColor": "綠色",
+    "ReportContent": "12/17-17:09花蓮縣秀林鄉發生規模3.4有感地震，最大震度花蓮縣銅門、南投縣奧萬大2級。",
+    "ReportImageURI": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026121717093334_H.png",
+    "ReportRemark": "本報告係中央氣象署地震觀測網即時地震資料地震速報之結果。",
+    "Web": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026121717093334",
+    "EarthquakeInfo": {
+     "OriginTime": "2026-12-17T17:09:33+08:00",
+     "Source": "中央氣象署",
+     "FocalDepth": 18.5,
+     "Epicenter": {
+      "Location": "花蓮縣政府西南西方  16.7  公里 (位於花蓮縣秀林鄉)",
+      "EpicenterLatitude": 23.94,
+      "EpicenterLongitude": 121.47
+     },
+     "EarthquakeMagnitude": {
+      "MagnitudeType": "芮氏規模",
+      "MagnitudeValue": 3.4
+     }
+    },
+    "Intensity": {
+     "ShakingArea": [
+      {
+       "AreaDesc": "花蓮縣地區",
+       "CountyName": "花蓮縣",
+       "InfoStatus": "observe",
+       "AreaIntensity": "2級",
+       "EqStation": [
+        {
+         "pga": {
+          "unit": "gal",
+          "EWComponent": 18.7,
+          "NSComponent": 20.44,
+          "VComponent": 10.96,
+          "IntScaleValue": 7.32
+         },
+         "pgv": {
+          "unit": "kine",
+          "EWComponent": 0.24,
+          "NSComponent": 0.17,
+          "VComponent": 0.1,
+          "IntScaleValue": 0.29
+         },
+         "StationName": "銅門",
+         "StationID": "ETM",
+         "InfoStatus": "observe",
+         "BackAzimuth": 223.5,
+         "EpicenterDistance": 3.96,
+         "SeismicIntensity": "2級",
+         "StationLatitude": 23.966,
+         "StationLongitude": 121.493
+        }
+       ]
+      },
+      {
+       "AreaDesc": "南投縣地區",
+       "CountyName": "南投縣",
+       "InfoStatus": "observe",
+       "AreaIntensity": "2級",
+       "EqStation": [
+        {
+         "pga": {
+          "unit": "gal",
+          "EWComponent": 2.89,
+          "NSComponent": 7.91,
+          "VComponent": 3.3,
+          "IntScaleValue": 3.76
+         },
+         "pgv": {
+          "unit": "kine",
+          "EWComponent": 0.05,
+          "NSComponent": 0.09,
+          "VComponent": 0.05,
+          "IntScaleValue": 0.1
+         },
+         "StationName": "奧萬大",
+         "StationID": "OWD",
+         "InfoStatus": "observe",
+         "BackAzimuth": 93.12,
+         "EpicenterDistance": 29.57,
+         "SeismicIntensity": "2級",
+         "StationLatitude": 23.955,
+         "StationLongitude": 121.176
+        }
+       ]
+      },
+      {
+       "AreaDesc": "最大震度2級地區",
+       "CountyName": "花蓮縣、南投縣",
+       "AreaIntensity": "2級",
+       "EqStation": []
+      }
+     ]
+    }
+   },
+   {
+    "IssueTime": "2026-12-14T09:27:08+08:00",
+    "ValidTime": {
+     "EndTime": "2026-12-14T17:27:08+08:00"
+    },
+    "EarthquakeNo": 115000,
+    "ReportType": "地震報告",
+    "ReportColor": "綠色",
+    "ReportContent": "12/14-09:23臺灣東部海域發生規模4.1有感地震，最大震度花蓮縣水璉2級。",
+    "ReportImageURI": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026121409235141_H.png",
+    "ReportRemark": "本報告係中央氣象署地震觀測網即時地震資料地震速報之結果。",
+    "Web": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026121409235141",
+    "EarthquakeInfo": {
+     "OriginTime": "2026-12-14T09:23:51+08:00",
+     "Source": "中央氣象署",
+     "FocalDepth": 36.4,
+     "Epicenter": {
+      "Location": "花蓮縣政府南南東方  29.1  公里 (位於臺灣東部海域)",
+      "EpicenterLatitude": 23.74,
+      "EpicenterLongitude": 121.7
+     },
+     "EarthquakeMagnitude": {
+      "MagnitudeType": "芮氏規模",
+      "MagnitudeValue": 4.1
+     }
+    },
+    "Intensity": {
+     "ShakingArea": [
+      {
+       "AreaDesc": "花蓮縣地區",
+       "CountyName": "花蓮縣",
+       "InfoStatus": "observe",
+       "AreaIntensity": "2級",
+       "EqStation": [
+        {
+         "pga": {
+          "unit": "gal",
+          "EWComponent": 4.51,
+          "NSComponent": 3.96,
+          "VComponent": 9.02,
+          "IntScaleValue": 5.08
+         },
+         "pgv": {
+          "unit": "kine",
+          "EWComponent": 0.12,
+          "NSComponent": 0.1,
+          "VComponent": 0.12,
+          "IntScaleValue": 0.13
+         },
+         "StationName": "水璉",
+         "StationID": "SHUL",
+         "InfoStatus": "observe",
+         "BackAzimuth": 111.67,
+         "EpicenterDistance": 14.82,
+         "SeismicIntensity": "2級",
+         "StationLatitude": 23.788,
+         "StationLongitude": 121.563
+        }
+       ]
+      },
+      {
+       "AreaDesc": "南投縣地區",
+       "CountyName": "南投縣",
+       "InfoStatus": "observe",
+       "AreaIntensity": "1級",
+       "EqStation": [
+        {
+         "pga": {
+          "unit": "gal",
+          "EWComponent": 1.1,
+          "NSComponent": 1.51,
+          "VComponent": 0.81,
+          "IntScaleValue": 1.16
+         },
+         "pgv": {
+          "unit": "kine",
+          "EWComponent": 0.03,
+          "NSComponent": 0.03,
+          "VComponent": 0.01,
+          "IntScaleValue": 0.03
+         },
+         "StationName": "奧萬大",
+         "StationID": "OWD",
+         "InfoStatus": "observe",
+         "BackAzimuth": 114.3,
+         "EpicenterDistance": 58.33,
+         "SeismicIntensity": "1級",
+         "StationLatitude": 23.955,
+         "StationLongitude": 121.176
+        }
+       ]
+      },
+      {
+       "AreaDesc": "臺中市地區",
+       "CountyName": "臺中市",
+       "InfoStatus": "observe",
+       "AreaIntensity": "1級",
+       "EqStation": [
+        {
+         "pga": {
+          "unit": "gal",
+          "EWComponent": 1.01,
+          "NSComponent": 1.52,
+          "VComponent": 0.62,
+          "IntScaleValue": 1.78
+         },
+         "pgv": {
+          "unit": "kine",
+          "EWComponent": 0.03,
+          "NSComponent": 0.05,
+          "VComponent": 0.01,
+          "IntScaleValue": 0.05
+         },
+         "StationName": "梨山",
+         "StationID": "FUSS",
+         "InfoStatus": "observe",
+         "BackAzimuth": 140.73,
+         "EpicenterDistance": 73,
+         "SeismicIntensity": "1級",
+         "StationLatitude": 24.248,
+         "StationLongitude": 121.244
+        }
+       ]
+      },
+      {
+       "AreaDesc": "宜蘭縣地區",
+       "CountyName": "宜蘭縣",
+       "InfoStatus": "observe",
+       "AreaIntensity": "1級",
+       "EqStation": [
+        {
+         "pga": {
+          "unit": "gal",
+          "EWComponent": 1.86,
+          "NSComponent": 1.75,
+          "VComponent": 0.61,
+          "IntScaleValue": 1.13
+         },
+         "pgv": {
+          "unit": "kine",
+          "EWComponent": 0.03,
+          "NSComponent": 0.03,
+          "VComponent": 0.01,
+          "IntScaleValue": 0.03
+         },
+         "StationName": "南澳",
+         "StationID": "ENA",
+         "InfoStatus": "observe",
+         "BackAzimuth": 183.9,
+         "EpicenterDistance": 76.49,
+         "SeismicIntensity": "1級",
+         "StationLatitude": 24.426,
+         "StationLongitude": 121.749
+        }
+       ]
+      },
+      {
+       "AreaDesc": "臺東縣地區",
+       "CountyName": "臺東縣",
+       "InfoStatus": "observe",
+       "AreaIntensity": "1級",
+       "EqStation": [
+        {
+         "pga": {
+          "unit": "gal",
+          "EWComponent": 1.09,
+          "NSComponent": 1.27,
+          "VComponent": 0.48,
+          "IntScaleValue": 0.8
+         },
+         "pgv": {
+          "unit": "kine",
+          "EWComponent": 0.02,
+          "NSComponent": 0.02,
+          "VComponent": 0.01,
+          "IntScaleValue": 0.02
+         },
+         "StationName": "成功",
+         "StationID": "CHK",
+         "InfoStatus": "observe",
+         "BackAzimuth": 25.04,
+         "EpicenterDistance": 78.41,
+         "SeismicIntensity": "1級",
+         "StationLatitude": 23.098,
+         "StationLongitude": 121.373
+        }
+       ]
+      },
+      {
+       "AreaDesc": "彰化縣地區",
+       "CountyName": "彰化縣",
+       "InfoStatus": "observe",
+       "AreaIntensity": "1級",
+       "EqStation": [
+        {
+         "pga": {
+          "unit": "gal",
+          "EWComponent": 0.98,
+          "NSComponent": 1.1,
+          "VComponent": 0.53,
+          "IntScaleValue": 0.97
+         },
+         "pgv": {
+          "unit": "kine",
+          "EWComponent": 0.02,
+          "NSComponent": 0.02,
+          "VComponent": 0.01,
+          "IntScaleValue": 0.02
+         },
+         "StationName": "彰化市",
+         "StationID": "WCHH",
+         "InfoStatus": "observe",
+         "BackAzimuth": 108.07,
+         "EpicenterDistance": 122.04,
+         "SeismicIntensity": "1級",
+         "StationLatitude": 24.079,
+         "StationLongitude": 120.558
+        }
+       ]
+      },
+      {
+       "AreaDesc": "最大震度2級地區",
+       "CountyName": "花蓮縣",
+       "AreaIntensity": "2級",
+       "EqStation": []
+      },
+      {
+       "AreaDesc": "最大震度1級地區",
+       "CountyName": "南投縣、臺中市、宜蘭縣、臺東縣、彰化縣",
+       "AreaIntensity": "1級",
+       "EqStation": []
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
